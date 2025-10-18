@@ -1,22 +1,10 @@
-import React, { useEffect, useState } from 'react';
+import React from 'react';
 import { motion } from 'framer-motion';
 import { ChevronDown, Download, Eye } from 'lucide-react';
+import { TypeAnimation } from 'react-type-animation';
 import { personalInfo } from '../mock';
 
 const Hero = () => {
-  const [titleIndex, setTitleIndex] = useState(0);
-  const titles = [
-    'AI/ML Developer',
-    'Full-Stack Engineer',
-    'Technology Enthusiast'
-  ];
-
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setTitleIndex((prev) => (prev + 1) % titles.length);
-    }, 3000);
-    return () => clearInterval(interval);
-  }, [titles.length]);
 
   const handleScrollDown = () => {
     const aboutSection = document.querySelector('#about');
