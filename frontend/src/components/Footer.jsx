@@ -28,9 +28,9 @@ const Footer = () => {
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           {/* Copyright */}
           <div className="text-center md:text-left">
-            <p className="text-slate-600 dark:text-gray-400 flex items-center gap-2 justify-center md:justify-start">
+            <div className="text-slate-600 dark:text-gray-400 flex items-center gap-2 justify-center md:justify-start">
               © 2025 {personalInfo.name}. Built with React & <Heart size={16} className="text-red-500" fill="currentColor" />
-            </p>
+            </div>
           </div>
 
           {/* Quick Links */}
