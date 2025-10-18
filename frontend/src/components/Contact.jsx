@@ -65,11 +65,11 @@ const Contact = () => {
   };
 
   const socialLinks = [
-    { icon: Linkedin, url: personalInfo.linkedin, color: 'hover:bg-blue-600' },
-    { icon: Github, url: personalInfo.github, color: 'hover:bg-slate-800 dark:hover:bg-white dark:hover:text-slate-800' },
-    { icon: Mail, url: `mailto:${personalInfo.email}`, color: 'hover:bg-red-500' },
-    { icon: Twitter, url: personalInfo.twitter, color: 'hover:bg-blue-400' },
-    { icon: Instagram, url: personalInfo.instagram, color: 'hover:bg-gradient-to-r hover:from-purple-500 hover:to-pink-500' }
+    { icon: Linkedin, url: personalInfo.linkedin, color: 'hover:bg-blue-600', name: 'LinkedIn' },
+    { icon: Github, url: personalInfo.github, color: 'hover:bg-slate-800 dark:hover:bg-white dark:hover:text-slate-800', name: 'GitHub' },
+    { icon: Mail, url: `mailto:${personalInfo.email}`, color: 'hover:bg-red-500', name: 'Email' },
+    { icon: Twitter, url: personalInfo.twitter, color: 'hover:bg-blue-400', name: 'Twitter' },
+    { icon: Instagram, url: personalInfo.instagram, color: 'hover:bg-gradient-to-r hover:from-purple-500 hover:to-pink-500', name: 'Instagram' }
   ];
 
   return (
