@@ -56,20 +56,26 @@ const Skills = () => {
                   {category.category}
                 </h3>
                 <div className="space-y-4">
-                  {category.technologies.map((tech, techIndex) => (
-                    <motion.div
-                      key={techIndex}
-                      whileHover={{ x: 5 }}
-                      className="flex items-center gap-3 p-3 bg-gray-50 dark:bg-zinc-800 rounded-lg group cursor-default"
-                    >
-                      <span className="text-2xl group-hover:scale-110 transition-transform">
-                        {tech.icon}
-                      </span>
-                      <span className="text-slate-700 dark:text-gray-300 font-medium">
-                        {tech.name}
-                      </span>
-                    </motion.div>
-                  ))}
+                  {category.technologies.map((tech, techIndex) => {
+                    const IconComponent = Icons[tech.icon];
+                    return (
+                      <motion.div
+                        key={techIndex}
+                        whileHover={{ x: 5 }}
+                        className="flex items-center gap-3 p-3 bg-gray-50 dark:bg-zinc-800 rounded-lg group cursor-default"
+                      >
+                        {IconComponent && (
+                          <IconComponent 
+                            size={24} 
+                            className="text-blue-600 dark:text-indigo-400 group-hover:scale-110 transition-transform" 
+                          />
+                        )}
+                        <span className="text-slate-700 dark:text-gray-300 font-medium">
+                          {tech.name}
+                        </span>
+                      </motion.div>
+                    );
+                  })}
                 </div>
               </motion.div>
             ))}
