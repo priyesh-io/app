@@ -36,36 +36,36 @@ export const skills = [
   {
     category: "Frontend",
     technologies: [
-      { name: "React", icon: "⚛️" },
-      { name: "Next.js", icon: "▲" },
-      { name: "TypeScript", icon: "TS" },
-      { name: "Tailwind CSS", icon: "🎨" },
-      { name: "HTML", icon: "HTML" },
-      { name: "CSS", icon: "CSS" },
-      { name: "JavaScript", icon: "JS" }
+      { name: "React", icon: "Component" },
+      { name: "Next.js", icon: "Triangle" },
+      { name: "TypeScript", icon: "FileCode2" },
+      { name: "Tailwind CSS", icon: "Palette" },
+      { name: "HTML", icon: "FileText" },
+      { name: "CSS", icon: "Paintbrush" },
+      { name: "JavaScript", icon: "Code2" }
     ]
   },
   {
     category: "Backend",
     technologies: [
-      { name: "Node.js", icon: "📗" },
-      { name: "Python", icon: "🐍" },
-      { name: "Django", icon: "🎸" },
-      { name: "Flask", icon: "🌶️" },
-      { name: "RESTful APIs", icon: "🔌" },
-      { name: "GraphQL", icon: "◐" }
+      { name: "Node.js", icon: "Server" },
+      { name: "Python", icon: "Code" },
+      { name: "Django", icon: "Layers" },
+      { name: "Flask", icon: "Flame" },
+      { name: "RESTful APIs", icon: "Globe" },
+      { name: "GraphQL", icon: "Network" }
     ]
   },
   {
     category: "Tools & Technologies",
     technologies: [
-      { name: "Git", icon: "📂" },
-      { name: "Docker", icon: "🐳" },
-      { name: "VS Code", icon: "💻" },
-      { name: "Figma", icon: "🎨" },
-      { name: "Firebase", icon: "🔥" },
-      { name: "Supabase", icon: "⚡" },
-      { name: "PostgreSQL", icon: "🐘" }
+      { name: "Git", icon: "GitBranch" },
+      { name: "Docker", icon: "Container" },
+      { name: "VS Code", icon: "Terminal" },
+      { name: "Figma", icon: "Figma" },
+      { name: "Firebase", icon: "Flame" },
+      { name: "Supabase", icon: "Zap" },
+      { name: "PostgreSQL", icon: "Database" }
     ]
   }
 ];
