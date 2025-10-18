@@ -203,7 +203,7 @@ const Contact = () => {
                           <Icon size={24} className="text-slate-700 dark:text-gray-300 group-hover:text-white" />
                         </div>
                         <span className="font-semibold text-slate-700 dark:text-gray-300 group-hover:text-white">
-                          {social.icon.name.replace('Lucide', '')}
+                          {social.name}
                         </span>
                       </motion.a>
                     );
