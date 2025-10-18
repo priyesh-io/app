@@ -20,7 +20,7 @@ const Hero = () => {
     >
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
-        <div className="absolute inset-0 bg-gradient-to-br from-blue-50/90 to-gray-100/90 dark:from-zinc-900/90 dark:to-zinc-800/90 z-10"></div>
+        <div className="absolute inset-0 bg-gradient-to-br from-blue-50/60 to-gray-100/60 dark:from-zinc-900/90 dark:to-zinc-800/90 z-10"></div>
         <img
           src={personalInfo.heroImage}
           alt="Hero Background"
