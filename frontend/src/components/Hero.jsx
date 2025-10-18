@@ -59,7 +59,7 @@ const Hero = () => {
           transition={{ duration: 0.8, delay: 0.2 }}
         >
           <motion.h1
-            className="text-6xl md:text-7xl lg:text-8xl font-bold mb-6 bg-gradient-to-r from-blue-600 to-red-500 dark:from-indigo-400 dark:to-yellow-400 bg-clip-text text-transparent"
+            className="text-6xl md:text-7xl lg:text-8xl font-bold mb-6 bg-gradient-to-r from-blue-600 to-red-500 dark:from-indigo-400 dark:to-yellow-400 bg-clip-text text-transparent leading-tight pb-2"
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.3 }}
@@ -68,21 +68,25 @@ const Hero = () => {
           </motion.h1>
 
           <motion.div
-            className="h-12 mb-6 flex items-center justify-center"
+            className="h-16 mb-6 flex items-center justify-center"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.5 }}
           >
-            <motion.h2
-              key={titleIndex}
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -20 }}
-              transition={{ duration: 0.5 }}
-              className="text-2xl md:text-3xl text-slate-700 dark:text-gray-300"
-            >
-              {titles[titleIndex]}
-            </motion.h2>
+            <TypeAnimation
+              sequence={[
+                'AI/ML Developer',
+                2000,
+                'Full-Stack Engineer',
+                2000,
+                'Technology Enthusiast',
+                2000,
+              ]}
+              wrapper="h2"
+              speed={50}
+              className="text-2xl md:text-3xl text-slate-700 dark:text-gray-300 font-semibold"
+              repeat={Infinity}
+            />
           </motion.div>
 
           <motion.p
